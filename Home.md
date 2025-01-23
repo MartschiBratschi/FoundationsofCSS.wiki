@@ -87,19 +87,19 @@ References
 ## Screenshots
 
 ### Average Popularity of Schlager per Year
-![Average Popularity of Schlager per Year](.data/Bildschirmfoto%202025-01-23%20um%2015.15.59.png)
+![Average Popularity of Schlager per Year](./data/Bildschirmfoto%202025-01-23%20um%2015.15.59.png)
 
 ---
 
 ### Popularity Distribution: Single vs. Multiple Artists
-![Popularity Distribution: Single vs Multiple Artists](.data/Bildschirmfoto%202025-01-23%20um%2015.16.17.png)
+![Popularity Distribution: Single vs Multiple Artists](./data/Bildschirmfoto%202025-01-23%20um%2015.16.17.png)
 
 ---
 
 ### Artist Collaboration Network (Colored by Communities)
-![Artist Collaboration Network](.data/Bildschirmfoto%202025-01-23%20um%2015.16.33.png)
+![Artist Collaboration Network](./data/Bildschirmfoto%202025-01-23%20um%2015.16.33.png)
 
 ---
 
 ### Popularity Change (%) After Events
-![Popularity Change After Events](.data/Bildschirmfoto%202025-01-23%20um%2015.16.51.png)
+![Popularity Change After Events](./data/Bildschirmfoto%202025-01-23%20um%2015.16.51.png)
