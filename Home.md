@@ -2,14 +2,6 @@
 
 This repository contains the code and resources for our project in the Foundations of Computational Social Systems course. The goal of the project is to analyze the popularity of Schlager music over time using Spotify API data.
 
-## Quick Links:
-* [Research Question](https://github.com/MartschiBratschi/FoundationsofCSS/wiki/_new#research-question)
-* [Data](https://github.com/MartschiBratschi/FoundationsofCSS/wiki/_new#data)
-* [Methodology](https://github.com/MartschiBratschi/FoundationsofCSS/wiki/_new#methodology)
-* [Results](https://github.com/MartschiBratschi/FoundationsofCSS/wiki/_new#results)
-* [Conclusion](https://github.com/MartschiBratschi/FoundationsofCSS/wiki/_new#conclusion)
-* [Acknowledgments](https://github.com/MartschiBratschi/FoundationsofCSS/wiki/_new#acknowledgments)
-
 ## Research Question
 
 The research question for our project is: “How has the popularity of Schlager music evolved from 2008 to 2024, and how do collaborations impact artist popularity?”
@@ -34,7 +26,7 @@ We retrieved data from the Spotify API, focusing on:
 
 ## Methodology
 
-How did we analyze the data?
+### How did we analyze the data?
 1. Data Retrieval:
 	* Used Spotify API for fetching track and artist data by year and genre (Schlager).
 2. Data Cleaning:
