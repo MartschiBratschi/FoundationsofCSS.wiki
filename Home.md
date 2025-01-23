@@ -6,7 +6,7 @@ This repository contains the code and resources for our project in the Foundatio
 
 The research question for our project is: “How has the popularity of Schlager music evolved from 2008 to 2024, and how do collaborations impact artist popularity?”
 
-We aim to understand:
+### We aim to understand:
 * Popularity trends in Schlager music over time.
 * The impact of artist collaborations on popularity.
 * The relationship between televised events and song popularity.
