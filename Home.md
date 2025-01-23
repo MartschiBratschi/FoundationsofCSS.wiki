@@ -43,8 +43,7 @@ We retrieved data from the Spotify API, focusing on:
 
 ## Results
 
-### What did we find?
-* Popularity Trends:
+### Popularity Trends:
 * Schlager music saw a steady increase in popularity after 2015, potentially linked to televised events.
 ### Artist Collaborations:
 * Songs with multiple artists were significantly more popular than solo performances (p < 0.05, Cohen’s d = 0.85, large effect size).
@@ -62,7 +61,7 @@ We retrieved data from the Spotify API, focusing on:
 
 ## Acknowledgments
 
-Thanks to:
+### Thanks to:
 * Course Team: For guidance and resources throughout the project.
 * Spotify API: For providing access to music data.
 * Group Members: For their collaboration and effort in bringing this project together.
