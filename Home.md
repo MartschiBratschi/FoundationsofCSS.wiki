@@ -83,6 +83,23 @@ References
 * [Spotify API Documentation](https://developer.spotify.com/documentation/)
 * [Louvain Community Detection](https://python-louvain.readthedocs.io/)
 * [Matplotlib Documentation](https://matplotlib.org/stable/contents.html)
-* [Course Guide](https://www.adelaide.edu.au/writingcentre/ua/media/28/learningguide-writingaresearchreport.pdf)
 
 ## Screenshots
+
+### Average Popularity of Schlager per Year
+![Average Popularity of Schlager per Year](./Bildschirmfoto%202025-01-23%20um%2015.15.59.png)
+
+---
+
+### Popularity Distribution: Single vs. Multiple Artists
+![Popularity Distribution: Single vs Multiple Artists](./Bildschirmfoto%202025-01-23%20um%2015.16.17.png)
+
+---
+
+### Artist Collaboration Network (Colored by Communities)
+![Artist Collaboration Network](./Bildschirmfoto%202025-01-23%20um%2015.16.33.png)
+
+---
+
+### Popularity Change (%) After Events
+![Popularity Change After Events](./Bildschirmfoto%202025-01-23%20um%2015.16.51.png)
