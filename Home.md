@@ -78,19 +78,19 @@ References
 ## Screenshots
 
 ### Average Popularity of Schlager per Year
-![Average Popularity of Schlager per Year](https://github.com/MartschiBratschi/FoundationsofCSS/blob/main/figures/Bildschirmfoto%202025-01-23%20um%2015.16.33.png)
+![Average Popularity of Schlager per Year](https://github.com/MartschiBratschi/FoundationsofCSS/blob/main/figures/Average%20Popularity%20of%20Schlager%20over%20Time.jpg)
 
 ---
 
 ### Popularity Distribution: Single vs. Multiple Artists
-![Popularity Distribution: Single vs Multiple Artists](https://github.com/MartschiBratschi/FoundationsofCSS/blob/main/figures/Bildschirmfoto%202025-01-23%20um%2015.16.51.png)
+![Popularity Distribution: Single vs Multiple Artists](https://github.com/MartschiBratschi/FoundationsofCSS/blob/main/figures/Popularity%20Distrubution.jpg)
 
 ---
 
 ### Artist Collaboration Network (Colored by Communities)
-![Artist Collaboration Network](https://github.com/MartschiBratschi/FoundationsofCSS/blob/main/figures/Bildschirmfoto%202025-01-23%20um%2015.16.17.png)
+![Artist Collaboration Network](https://github.com/MartschiBratschi/FoundationsofCSS/blob/main/figures/Artist_Network_Communities.jpg)
 
 ---
 
 ### Popularity Change (%) After Events
-![Popularity Change After Events](https://github.com/MartschiBratschi/FoundationsofCSS/blob/main/figures/Bildschirmfoto%202025-01-23%20um%2015.15.59.png)
+![Popularity Change After Events](https://github.com/MartschiBratschi/FoundationsofCSS/blob/main/figures/popularity_change_after_events_sorted.jpg)
